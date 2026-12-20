@@ -1,9 +1,7 @@
 const english=document.documentElement.lang==='en'
 try{
- document.querySelector('.readingLinks a[hreflang]')?.addEventListener('click',e=>localStorage.setItem('bleoodLang',e.currentTarget.hreflang))
- if(english)localStorage.setItem('bleoodLang','en')
-
- else localStorage.setItem('bleoodLang','ru')
+ document.querySelector('.readingLinks a[hreflang]')?.addEventListener('click',e=>localStorage.setItem('bleoodPreferredLang',e.currentTarget.hreflang))
+ if(location.pathname.endsWith('/en.html'))localStorage.setItem('bleoodPreferredLang','en')
 }catch{}
 const englishData=english?fetch('en-cards.json').then(r=>r.json()).catch(()=>({})):null
 function translatedCards(rows,dict){

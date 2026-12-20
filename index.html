@@ -1,24 +1,25 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
 <head>
+<script>try{if(localStorage.getItem("bleoodPreferredLang")==="ru")location.replace("ru.html"+location.search+location.hash)}catch{}</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#141416">
-<title>bleood AI — чат о рэпере, его биографии и дискографии</title>
-<meta name="description" content="Спроси bleood AI о ранних никах рэпера, песнях и концертах. Найди треклисты и даты релизов, проверь источники и пройди викторину на русском или английском.">
+<title>bleood AI — Fan Chat, Biography, Albums and Tracklists</title>
+<meta name="description" content="Explore bleood’s music in a bilingual fan chat. Find early aliases, album tracklists, release dates and live shows, check sources and take the quiz.">
 <link rel="canonical" href="https://aneken1.github.io/bleood-ai/">
-<link rel="alternate" hreflang="ru" href="https://aneken1.github.io/bleood-ai/">
-<link rel="alternate" hreflang="en" href="https://aneken1.github.io/bleood-ai/en.html">
+<link rel="alternate" hreflang="ru" href="https://aneken1.github.io/bleood-ai/ru.html">
+<link rel="alternate" hreflang="en" href="https://aneken1.github.io/bleood-ai/">
 <link rel="alternate" hreflang="x-default" href="https://aneken1.github.io/bleood-ai/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="bleood AI">
-<meta property="og:title" content="bleood AI — чат о рэпере, его биографии и дискографии">
-<meta property="og:description" content="Спроси bleood AI о ранних никах рэпера, песнях и концертах. Найди треклисты и даты релизов, проверь источники и пройди викторину на русском или английском.">
+<meta property="og:title" content="bleood AI — Fan Chat, Biography, Albums and Tracklists">
+<meta property="og:description" content="Explore bleood’s music in a bilingual fan chat. Find early aliases, album tracklists, release dates and live shows, check sources and take the quiz.">
 <meta property="og:url" content="https://aneken1.github.io/bleood-ai/">
 <meta property="og:image" content="https://aneken1.github.io/bleood-ai/icon512.png">
 <meta property="og:image:alt" content="bleood AI">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","url":"https://aneken1.github.io/bleood-ai/","inLanguage":"ru","name":"bleood AI","description":"Спроси bleood AI о ранних никах рэпера, песнях и концертах. Найди треклисты и даты релизов, проверь источники и пройди викторину на русском или английском.","image":"https://aneken1.github.io/bleood-ai/icon512.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","url":"https://aneken1.github.io/bleood-ai/","inLanguage":"en","name":"bleood AI","description":"Explore bleood’s music in a bilingual fan chat. Find early aliases, album tracklists, release dates and live shows, check sources and take the quiz.","image":"https://aneken1.github.io/bleood-ai/icon512.png"}</script>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon192.png">
 
@@ -460,6 +461,11 @@ html[lang=en] #tabs button{font-size:13px}
 
 @media(max-width:480px){#hero h1{margin-bottom:20px}}
 .status{flex-wrap:wrap;row-gap:4px}.status .light{background:#50dc99;box-shadow:0 0 8px #50dc9944}#onlineCount{font-variant-numeric:tabular-nums}</style>
+<link rel="sitemap" type="application/xml" href="https://aneken1.github.io/bleood-ai/sitemap.xml">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:image" content="https://aneken1.github.io/bleood-ai/icon512.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"bleood AI","url":"https://aneken1.github.io/bleood-ai/","inLanguage":"en","applicationCategory":"EntertainmentApplication","operatingSystem":"Web","description":"Fan chat about rapper bleood, his songs, albums and live shows."}</script>
+<link rel="preload" href="lookup.js" as="script">
 </head>
 <body class="home">
 <svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true">
@@ -479,20 +485,20 @@ html[lang=en] #tabs button{font-size:13px}
 
 
 <div class="scrim" data-ui="action0"></div>
-<aside class="glass" aria-label="Навигация">
-  <div class="brand"><b>bleood</b><button class="square" aria-label="Свернуть панель" data-ui="action1"><svg><use href="#panel"/></svg></button></div>
+<aside class="glass" aria-label="Navigation">
+  <div class="brand"><b>bleood</b><button class="square" aria-label="Collapse sidebar" data-ui="action1"><svg><use href="#panel"/></svg></button></div>
   <nav>
-   <button class="glass" data-ui="action2"><svg><use href="#new"/></svg>Новый чат</button>
-   <button data-ui="action3"><svg><use href="#library"/></svg>База знаний</button>
+   <button class="glass" data-ui="action2"><svg><use href="#new"/></svg>New chat</button>
+   <button data-ui="action3"><svg><use href="#library"/></svg>Knowledge base</button>
   </nav>
-  <button data-ui="action4"><svg><use href="#heart"/></svg>Фанатские записи</button>
-  <button id="openClub"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg>Музыка и викторина</button>
-  <div class="history" hidden><div class="label">Недавние чаты</div><div id="recent"></div></div>
-  <button id="settingsBtn"><svg viewBox="0 0 24 24"><path d="M3 7h5m4 0h9M3 17h10m4 0h4"/><circle cx="10" cy="7" r="2.5"/><circle cx="15" cy="17" r="2.5"/></svg>Настройки</button>
+  <button data-ui="action4"><svg><use href="#heart"/></svg>Fan discussions</button>
+  <button id="openClub"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg>Music & quiz</button>
+  <div class="history" hidden><div class="label">Recent chats</div><div id="recent"></div></div>
+  <button id="settingsBtn"><svg viewBox="0 0 24 24"><path d="M3 7h5m4 0h9M3 17h10m4 0h4"/><circle cx="10" cy="7" r="2.5"/><circle cx="15" cy="17" r="2.5"/></svg>Settings</button>
   <div class="status"><span class="light"></span><span id="count"></span></div>
 </aside>
 <img hidden id="photo" width="1440" height="900" alt="" loading="eager" fetchpriority="high"><main>
- <header><button class="glass square" aria-label="Открыть панель" data-ui="action5"><svg><use href="#panel"/></svg></button><span>bleood <em>AI</em></span></header>
+ <header><button class="glass square" aria-label="Open sidebar" data-ui="action5"><svg><use href="#panel"/></svg></button><span>bleood <em>AI</em></span></header>
  <section id="chat">
   <div id="hero">
     <div id="wave" aria-hidden="true">
@@ -500,75 +506,75 @@ html[lang=en] #tabs button{font-size:13px}
      
      <div class="bars"></div>
     </div>
-    <h1>Что хочешь узнать о <i>bleood</i>?</h1>
-    <div id="chips" class="row"><button class="glass"><svg aria-hidden="true"><use href="#book"/></svg>Полная биография</button><button class="glass"><svg aria-hidden="true"><use href="#disc"/></svg>Первый альбом</button><button class="glass"><svg aria-hidden="true"><use href="#heart"/></svg>Что говорят фанаты?</button></div>
-    <div class="readingLinks"><a href="guide.html">Биография и дискография bleood</a> · <a href="en.html" hreflang="en">English</a></div>
-    <noscript>Для отправки вопросов включи JavaScript.</noscript>
+    <h1>Ask <i>bleood AI</i></h1>
+    <div id="chips" class="row"><button class="glass"><svg aria-hidden="true"><use href="#book"/></svg>Full biography</button><button class="glass"><svg aria-hidden="true"><use href="#disc"/></svg>First album</button><button class="glass"><svg aria-hidden="true"><use href="#heart"/></svg>What do fans say?</button></div>
+    <div class="readingLinks"><a href="ru.html" hreflang="ru">Русский</a></div>
+    <noscript>Enable JavaScript to send questions.</noscript>
   </div>
   <div id="messages" aria-live="polite"></div>
  </section>
- <section hidden id="edit"><h2>Предложить факт</h2><p>Напиши вопрос и ответ своими словами. Не добавляй личные данные. Предложение увидит модератор. Разные варианты вопроса можно разделить знаком |.</p>
- <label>Вопрос<input class="glass" id="titleQ" maxlength="500"></label>
- <label>Ответ<textarea class="glass" id="answer" maxlength="3500"></textarea></label>
- <label>Ссылка на источник (обязательно)<input class="glass" id="source" placeholder="https://"></label>
- <button class="red" id="saveBtn">На проверку</button> <span id="statusText" role="status"></span><details><summary>Обмен знаниями</summary>
-<p>Заполни форму и скачай предложение, чтобы поделиться им с другом. Для проверки чужого предложения открой его здесь. Предложения публикуются только после проверки.</p>
-<button id="downloadFact">Скачать предложение</button>
-<label>Открыть предложение из файла<input type="file" id="importFact" accept=".json"></label>
+ <section hidden id="edit"><h2>Suggest a fact</h2><p>Write the question and answer in your own words. Leave out personal information. A moderator will review it. Separate alternative questions with |.</p>
+ <label>Question<input class="glass" id="titleQ" maxlength="500"></label>
+ <label>Answer<textarea class="glass" id="answer" maxlength="3500"></textarea></label>
+ <label>Source link (required)<input class="glass" id="source" placeholder="https://"></label>
+ <button class="red" id="saveBtn">Submit for review</button> <span id="statusText" role="status"></span><details><summary>Share knowledge</summary>
+<p>Download your suggestion to share it with a friend, or open a file for review. Suggestions are published after moderation.</p>
+<button id="downloadFact">Download suggestion</button>
+<label>Open suggestion file<input type="file" id="importFact" accept=".json"></label>
 </details></section>
- <section hidden id="libraryView"><h2>База знаний</h2><p id="libraryInfo"></p><select id="topicFilter" aria-label="Раздел базы знаний"><option value="">Все темы</option><option value="learned">RU + EN</option><option value="saved">Мои сохранённые ответы</option><option value="bio">Биография и пресса</option><option value="live">Концерты и сетлисты</option><option value="order">Порядок песен и таймкоды</option><option value="tracks">Треки, жанры и фиты</option><option value="meta">Лейблы, коды и маркировка</option><option value="albums">Альбомы и релизы</option></select><input type="search" id="lookup" placeholder="Найти трек, альбом или факт" aria-label="Поиск по базе"><div id="libraryList" class="glass"></div></section>
+ <section hidden id="libraryView"><h2>Knowledge base</h2><p id="libraryInfo"></p><select id="topicFilter" aria-label="Category"><option value="">All topics</option><option value="learned">RU + EN</option><option value="saved">My saved answers</option><option value="bio">Biography & press</option><option value="live">Shows & setlists</option><option value="order">Track order & timestamps</option><option value="tracks">Tracks, genres & features</option><option value="meta">Labels, codes & ratings</option><option value="albums">Albums & releases</option></select><input type="search" id="lookup" placeholder="Find a track, album or fact" aria-label="Search the knowledge base"><div id="libraryList" class="glass"></div></section>
  <form id="compose" class="glass" autocomplete="off">
-  <div id="askHint"><span>Ты общаешься с ИИ. О рэпере спрашивай по имени.</span><strong>«Какой первый трек у bleood?»</strong> вместо «Какой у тебя был первый трек?»</div>
-  <input aria-describedby="askHint shareNotice" maxlength="500" required id="query" placeholder="Спроси о bleood или просто напиши…" aria-label="Вопрос о bleood">
-  <button aria-label="Отправить" class="red"><svg><use href="#send"/></svg></button>
+  <div id="askHint"><span>You’re chatting with AI. Use the artist’s name when asking about him.</span><strong>“What was bleood’s first song?”</strong> instead of “What was your first song?”</div>
+  <input aria-describedby="askHint shareNotice" maxlength="500" required id="query" placeholder="Ask about bleood or just chat…" aria-label="Question about bleood">
+  <button aria-label="Send" class="red"><svg><use href="#send"/></svg></button>
  </form>
  
- <footer><span id="shareNotice"></span><span id="cloudHint" role="status"></span> <strong>Сделал Aneken</strong></footer>
+ <footer><span id="shareNotice"></span><span id="cloudHint" role="status"></span> <strong>Made by Aneken</strong></footer>
 </main>
-<dialog id="club" aria-label="Музыка и викторина"><div class="clubHead"><strong>bleood</strong><button id="closeClub" aria-label="Закрыть">✕</button></div><div id="clubTabs"></div><div id="clubContent"></div></dialog>
+<dialog id="club" aria-label="Music & quiz"><div class="clubHead"><strong>bleood</strong><button id="closeClub" aria-label="Close">✕</button></div><div id="clubTabs"></div><div id="clubContent"></div></dialog>
 <dialog id="prefs" aria-labelledby="prefTitle">
- <div class="top"><h2 id="prefTitle">Настройки</h2><button class="square" aria-label="Закрыть" data-ui="action6">×</button></div>
- <div id="tabs"><button class="active">Стиль</button><button>Обои</button><button>Модель</button><button>Пояснение</button></div>
-<div class="pane"><label id="languageLabel">Язык / Language<select id="language"><option value="ru">Русский</option><option value="en">English</option></select></label><fieldset><legend>Тема</legend><div class="options">
- <button data-theme="black"><i style="--color:#ff354c"></i>Чёрная</button>
- <button data-theme="ash"><i style="--color:#ccc"></i>Графит</button>
- <button data-theme="violet"><i style="--color:#be85ff"></i>Фиолетовая</button>
-<button data-theme="rose"><i style="--color:#ffa1ce"></i>Сакура</button><button data-theme="ocean"><i style="--color:#77dfff"></i>Океан</button><button data-theme="mint"><i style="--color:#78ebbc"></i>Мята</button>
+ <div class="top"><h2 id="prefTitle">Settings</h2><button class="square" aria-label="Close" data-ui="action6">×</button></div>
+ <div id="tabs"><button class="active">Style</button><button>Wallpapers</button><button>Model</button><button>Guide</button></div>
+<div class="pane"><label id="languageLabel">Язык / Language<select id="language"><option value="ru">Русский</option><option value="en">English</option></select></label><fieldset><legend>Theme</legend><div class="options">
+ <button data-theme="black"><i style="--color:#ff354c"></i>Black</button>
+ <button data-theme="ash"><i style="--color:#ccc"></i>Graphite</button>
+ <button data-theme="violet"><i style="--color:#be85ff"></i>Violet</button>
+<button data-theme="rose"><i style="--color:#ffa1ce"></i>Sakura</button><button data-theme="ocean"><i style="--color:#77dfff"></i>Ocean</button><button data-theme="mint"><i style="--color:#78ebbc"></i>Mint</button>
  </div></fieldset>
- <fieldset><legend>Шрифт логотипа</legend><div class="options">
- <button data-font="impact"><span class="sample" style="--face:Impact,sans-serif;--tilt:-9deg">bleood</span>Андеграунд</button>
- <button data-font="classic"><span class="sample" style="--face:Georgia;--tilt:0deg">bleood</span>Классика</button>
- <button data-font="mono"><span class="sample" style="--face:Consolas;--tilt:0deg">bleood</span>Моно</button>
+ <fieldset><legend>Logo font</legend><div class="options">
+ <button data-font="impact"><span class="sample" style="--face:Impact,sans-serif;--tilt:-9deg">bleood</span>Underground</button>
+ <button data-font="classic"><span class="sample" style="--face:Georgia;--tilt:0deg">bleood</span>Classic</button>
+ <button data-font="mono"><span class="sample" style="--face:Consolas;--tilt:0deg">bleood</span>Mono</button>
  </div></fieldset>
- <label class="slider">Размер текста чата<output id="readingValue"></output><input type="range" id="reading" min="14" max="24"></label><label><input type="checkbox" id="animateUi">Анимации и плавный вывод текста</label></div><div class="pane" hidden><fieldset><legend>bleood</legend><div class="photos"><button data-pick="0"><span></span>Без фото</button><button data-pick="9"><img alt="" width="120" height="58" loading="lazy">Кадр 4</button><button data-pick="3"><img alt="" width="120" height="58" loading="lazy">Кадр 3</button><button data-pick="1"><img alt="" width="120" height="58" loading="lazy">Кадр 1</button><button data-pick="2"><img alt="" width="120" height="58" loading="lazy">Кадр 2</button></div>
+ <label class="slider">Chat text size<output id="readingValue"></output><input type="range" id="reading" min="14" max="24"></label><label><input type="checkbox" id="animateUi">Animations and typing effect</label></div><div class="pane" hidden><fieldset><legend>bleood</legend><div class="photos"><button data-pick="0"><span></span>No photo</button><button data-pick="9"><img alt="" width="120" height="58" loading="lazy">Photo 4</button><button data-pick="3"><img alt="" width="120" height="58" loading="lazy">Photo 3</button><button data-pick="1"><img alt="" width="120" height="58" loading="lazy">Photo 1</button><button data-pick="2"><img alt="" width="120" height="58" loading="lazy">Photo 2</button></div>
 <small id="picStatus"></small><a href="https://www.thefader.com/2026/05/26/bleood-protagonist-tour-concert-review" target="_blank" rel="noreferrer">Abie Niedzwiecki / The FADER ↗</a></fieldset>
-<fieldset><legend>Doki Doki Literature Club!</legend><div class="photos anime"><button data-pick="4"><img alt="" width="120" height="58" loading="lazy">Моника</button><button data-pick="5"><img alt="" width="120" height="58" loading="lazy">Юри</button><button data-pick="6"><img alt="" width="120" height="58" loading="lazy">Сайори</button><button data-pick="7"><img alt="" width="120" height="58" loading="lazy">Нацуки</button><button data-pick="8"><img alt="" width="120" height="58" loading="lazy">Весь клуб</button></div><a href="https://ddlc.plus/" target="_blank" rel="noreferrer">Team Salvato · официальный сайт ↗</a></fieldset><label class="slider">Яркость обоев<output id="strengthValue"></output><input type="range" id="strength" min="5" max="65"></label><label class="slider">Размытие<output id="softnessValue"></output><input type="range" id="softness" min="0" max="12"></label></div><div class="pane" hidden><fieldset><legend>bleood AI</legend><p><b>Запасная модель в браузере</b></p>
-<select id="sizeQ" aria-label="Размер модели" style="width:100%;background:var(--surface);color:inherit;padding:10px;border:1px solid var(--line);border-radius:10px;font:inherit">
-<option value="0.5">Qwen 0.5B · лёгкая · 1,1 ГБ видеопамяти</option>
-<option value="1.5">Qwen 1.5B · стандарт · 1,9 ГБ видеопамяти</option>
-<option value="3">Qwen 3B · большая · 2,9 ГБ видеопамяти</option><option value="hermes">Hermes 3 · 3B · 3 ГБ видеопамяти</option></select><div id="advice" class="guide"></div>
-<small>Для WebGPU. При первом запуске скачиваются веса модели, от нескольких сотен МБ до нескольких ГБ. После загрузки ответы формируются на этом устройстве.</small>
-<div class="guide"><b>На телефоне</b><p>Начни с 0.5B по Wi-Fi. Если вкладка зависает, отключи модель. Поиск по базе работает и без неё.</p><p id="gpuInfo"></p></div><button id="localLoad"></button><small id="modelStatus" role="status"></small>
-<button type="button" id="eraseAI">Удалить ИИ с устройства</button>
-<small>Удаляет все скачанные модели этого сайта в этом браузере. Чаты и настройки останутся.</small>
+<fieldset><legend>Doki Doki Literature Club!</legend><div class="photos anime"><button data-pick="4"><img alt="" width="120" height="58" loading="lazy">Monika</button><button data-pick="5"><img alt="" width="120" height="58" loading="lazy">Yuri</button><button data-pick="6"><img alt="" width="120" height="58" loading="lazy">Sayori</button><button data-pick="7"><img alt="" width="120" height="58" loading="lazy">Natsuki</button><button data-pick="8"><img alt="" width="120" height="58" loading="lazy">Full club</button></div><a href="https://ddlc.plus/" target="_blank" rel="noreferrer">Team Salvato · official site ↗</a></fieldset><label class="slider">Wallpaper brightness<output id="strengthValue"></output><input type="range" id="strength" min="5" max="65"></label><label class="slider">Blur<output id="softnessValue"></output><input type="range" id="softness" min="0" max="12"></label></div><div class="pane" hidden><fieldset><legend>bleood AI</legend><p><b>Backup browser model</b></p>
+<select id="sizeQ" aria-label="Model size" style="width:100%;background:var(--surface);color:inherit;padding:10px;border:1px solid var(--line);border-radius:10px;font:inherit">
+<option value="0.5">Qwen 0.5B · light · 1.1 GB VRAM</option>
+<option value="1.5">Qwen 1.5B · standard · 1.9 GB VRAM</option>
+<option value="3">Qwen 3B · large · 2.9 GB VRAM</option><option value="hermes">Hermes 3 · 3B · 3 GB VRAM</option></select><div id="advice" class="guide"></div>
+<small>Requires WebGPU. The first download takes several hundred MB to several GB. The model runs on this device.</small>
+<div class="guide"><b>On mobile</b><p>Start with 0.5B on Wi-Fi. Disable it if the tab freezes. The knowledge base works without it.</p><p id="gpuInfo"></p></div><button id="localLoad"></button><small id="modelStatus" role="status"></small>
+<button type="button" id="eraseAI">Remove AI from device</button>
+<small>Removes all models downloaded by this site in this browser. Chats and settings stay available.</small>
 <small id="eraseStatus" role="status"></small></fieldset>
-<label><input type="checkbox" id="street">Иногда использовать разговорные слова</label>
+<label><input type="checkbox" id="street">Use casual language occasionally</label>
  </div>
 <div class="pane infoText" hidden>
-<h3>Что спросить у bleood AI?</h3>
-<p>Нажми на вопрос, чтобы вставить его в чат. Перед отправкой можешь поменять текст.</p>
+<h3>What can I ask bleood AI?</h3>
+<p>Tap a question to put it in the chat. Edit it before sending.</p>
 <div id="examples">
-<button type="button">Какие ники были у bleood?</button>
-<button type="button">Что идёт после happy tree friends?</button>
-<button type="button">Что играл bleood в Лондоне?</button>
+<button type="button">What were his old names?</button>
+<button type="button">What comes after happy tree friends?</button>
+<button type="button">What did he play in London?</button>
 </div>
-<h3>Как получить точный ответ?</h3>
-<p>Для песни укажи название, для концерта — город и год. Если ответ кажется странным, проверь ссылки под ним или нажми 👎 и выбери причину.</p>
-<h3>Где найти прошлые ответы?</h3>
-<p>Открой «База знаний» → «Мои сохранённые ответы». Они хранятся в истории этого браузера. Если удалишь чат, его сообщения исчезнут и из подборки.</p>
-<h3>Приватность</h3><p id="publicInfo"></p><p id="remaining"></p>
-<p>Готовые ответы из базы не тратят лимит. Когда он закончится, для свободного общения можно скачать ИИ во вкладке «Модель».</p>
-</div><div class="done"><button class="red" data-ui="action7">Готово</button></div>
+<h3>How can I get a better answer?</h3>
+<p>Include the song title or the city and year of a concert. Check the source links or tap 👎 to report a problem.</p>
+<h3>Where are my previous answers?</h3>
+<p>Open Knowledge base → My saved answers. Deleting a chat removes its messages from this list.</p>
+<h3>Privacy</h3><p id="publicInfo"></p><p id="remaining"></p>
+<p>Answers from the knowledge base use no cloud requests. When you run out, download a browser model in the Model tab to keep chatting.</p>
+</div><div class="done"><button class="red" data-ui="action7">Done</button></div>
 </dialog>
 <script src="language.js"></script>
 <script src="lookup.js"></script><script src="app.js"></script>

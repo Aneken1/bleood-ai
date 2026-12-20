@@ -6,9 +6,9 @@ const root=document.documentElement, prefs=el('prefs'),animateUi=el('animateUi')
 el('publicInfo').textContent=english?'Search and chat history stay in this browser. Optional model files and external images are downloaded separately.':'Поиск работает в браузере. История сохраняется на этом устройстве. Файлы моделей и внешние изображения загружаются отдельно.'
 el('language').value=english?'en':'ru'
 el('language').onchange=()=>{
- localStorage.setItem('bleoodLang',el('language').value)
+ localStorage.setItem('bleoodPreferredLang',el('language').value)
  sessionStorage.setItem('returnToChat',JSON.stringify({index:threads.indexOf(active),draft:query.value}))
- location.assign(el('language').value==='en'?'en.html':'./')
+ location.assign(el('language').value==='en'?'./':'ru.html')
 }
 const appearance={theme:'violet',font:'classic',motion:true,wall:0}
 try{Object.assign(appearance,JSON.parse(localStorage.bleoodStyleV2||'{}'))}catch{}
